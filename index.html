@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mares Task Board</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="top-bar">
+    <h1>Task Board</h1>
+    <span id="api-status">Checking...</span>
+  </div>
+
+  <div class="add-section">
+    <input type="text" id="new-task" placeholder="Type a task here..." />
+    <button onclick="addTask()">Add to Board</button>
+  </div>
+
+  <div id="board">
+    <p>Loading board...</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

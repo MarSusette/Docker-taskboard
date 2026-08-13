@@ -1,0 +1,163 @@
+:root {
+  --bg-main: whitesmoke;
+  --bg-panel: white;
+  --text-main: darkslategray;
+  --text-gray: dimgray;
+  --status-online: mediumseagreen;
+  
+  --btn-primary: dodgerblue;
+  --btn-primary-hover: royalblue;
+  --btn-text: white;
+  --btn-danger: mistyrose;
+  --btn-danger-text: red;
+  --btn-danger-hover: lightcoral;
+  
+  --card-bg: lightyellow;
+  --card-done-bg: lightgray;
+  
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1);
+  --shadow-card: 2px 4px 8px rgba(0,0,0,0.08);
+  
+  --radius-sm: 6px;
+  --radius-md: 10px;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  margin: 0;
+  padding: 30px;
+}
+
+.top-bar {
+  background-color: var(--bg-panel);
+  padding: 15px 25px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-bar h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+#api-status {
+  color: var(--text-gray);
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 5px 12px;
+  background-color: whitesmoke;
+  border-radius: 20px;
+}
+
+#api-status.online {
+  color: var(--status-online);
+  background-color: honeydew;
+}
+
+.add-section {
+  margin: 25px 0;
+  background-color: var(--bg-panel);
+  padding: 25px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  gap: 15px;
+}
+
+input[type="text"] {
+  padding: 12px 15px;
+  width: 60%;
+  font-size: 16px;
+  border: 1px solid lightsteelblue;
+  border-radius: var(--radius-sm);
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input[type="text"]:focus {
+  border-color: var(--btn-primary);
+}
+
+button {
+  padding: 12px 25px;
+  background-color: var(--btn-primary);
+  color: var(--btn-text);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: var(--btn-primary-hover);
+}
+
+#board {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.task-card {
+  background-color: var(--card-bg);
+  width: 220px;
+  min-height: 160px;
+  padding: 20px;
+  border-radius: 4px 4px 15px 4px; 
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  word-break: break-all; 
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+
+.task-card:hover {
+  transform: translateY(-3px);
+}
+
+.task-card.done {
+  background-color: var(--card-done-bg);
+  box-shadow: none;
+}
+
+.task-card.done span {
+  text-decoration: line-through;
+  color: var(--text-gray);
+}
+
+.del-btn {
+  background-color: var(--btn-danger);
+  color: var(--btn-danger-text);
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+}
+
+.del-btn:hover {
+  background-color: var(--btn-danger-hover);
+}
+
+.task-content {
+  display: flex;
+  align-items: flex-start; 
+  gap: 12px;
+  text-align: left;
+  word-break: break-word;
+}
+
+.task-content input {
+  margin-top: 5px;
+  cursor: pointer;
+  width: 16px;
+  height: 16px;
+}
